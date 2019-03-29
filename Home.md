@@ -5,6 +5,8 @@ We have provided some guidance as to the timing, and configuration we believe wo
 
 We believe that the configuration should be separate from the test code to provide maximum portability between multiple environments, and protect code updates from overwriting your configuration.
 
+<!-- TOC -->autoauto- [Welcome to the PSADHealth wiki!](#welcome-to-the-psadhealth-wiki)auto    - [1.  Identify the tests you want to automate.](#1--identify-the-tests-you-want-to-automate)auto    - [2. Identify where the tests should run:](#2-identify-where-the-tests-should-run)auto    - [3. Identify timing for the tests to run:](#3-identify-timing-for-the-tests-to-run)auto    - [4. Identify the Desired output level.](#4-identify-the-desired-output-level)auto    - [5. Identify the alerting methods.](#5-identify-the-alerting-methods)autoauto<!-- /TOC -->
+
 
 Some of the concepts followed when creating these tools are listed below.
 
