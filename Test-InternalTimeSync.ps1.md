@@ -11,7 +11,7 @@ This script runs from a source server and retrieves the time from the DC with th
     WMI
 
 ### Automatic repair option:
-    Yes, if the time drift is higher than the defined limit, the script will run 'w32tm /resync' on the DC that is over the limit.
+Yes, if the time drift is higher than the defined limit, the script will run 'w32tm /resync' on the DC that is over the limit.
 
 ### EventID Definitions:
     17030 - Failure
